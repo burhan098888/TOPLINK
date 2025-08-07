@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yuscom - Bikin Kamu Tidur Nyenyak</title>
+    <meta name="description" content="PT. Yus Telecom Indonesia adalah perusahaan berbasis teknologi informasi yang berperan sebagai supplier produk digital.">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="https://yuscom.co.id/wp-content/uploads/2023/07/Yuscom-Logo_index.png" alt="Yuscom" height="40">
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#products">Harga Produk</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Tentang Kami
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#about">Tentang Kami</a></li>
+                            <li><a class="dropdown-item" href="https://t.me/HELPDESK_YUSCOM">Kontak</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#blog">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://drive.google.com/file/d/1EdW_if1UBXqb1EslzJVvh4g6MnvnLGso/view">Dokumentasi API</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6">
+                    <div class="hero-content">
+                        <h1 class="hero-title">Integrasikan kebutuhan bisnismu dengan produk pulsa, paket data, voucher game, token listrik, dan 6.000+ produk PPOB lainnya</h1>
+                        <a href="https://yuscom.co.id/pendaftaran/" class="btn btn-primary btn-lg mt-4">Daftar Sekarang</a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image">
+                        <img src="https://yuscom.co.id/wp-content/uploads/2023/07/Ilustrator-1024x577.png" alt="Yuscom Illustration" class="img-fluid">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-4 mb-4">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <img src="https://yuscom.co.id/wp-content/uploads/2023/07/Transaksi-Harian-150x150.png" alt="Transaksi Harian" class="img-fluid">
+                        </div>
+                        <h3 class="stat-number">100.000+</h3>
+                        <p class="stat-label">Transaksi Harian</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <img src="https://yuscom.co.id/wp-content/uploads/2023/07/produk-digital-150x150.png" alt="Produk Digital" class="img-fluid">
+                        </div>
+                        <h3 class="stat-number">6.000+</h3>
+                        <p class="stat-label">Produk Digital</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <img src="https://yuscom.co.id/wp-content/uploads/2023/07/integrasi-userku-150x150.png" alt="Integrasi YuserKu" class="img-fluid">
+                        </div>
+                        <h3 class="stat-number">600+</h3>
+                        <p class="stat-label">Integrasi YuserKu</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info Section -->
+    <section class="info-section">
+        <div class="container">
+            <div class="row align-items-center mb-4">
+                <div class="col-md-6">
+                    <h2>Informasi Terbaru</h2>
+                </div>
+                <div class="col-md-6 text-end">
+                    <div class="carousel-controls">
+                        <button class="btn btn-outline-primary me-2" id="prevBtn">
+                            <i class="fas fa-arrow-left"></i>
+                        </button>
+                        <button class="btn btn-outline-primary" id="nextBtn">
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="infoCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="https://yuscom.co.id/wp-content/uploads/2024/04/banner-aplikasi-01-1024x328.webp" class="d-block w-100" alt="Banner Aplikasi 1">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://yuscom.co.id/wp-content/uploads/2024/04/banner-aplikasi-02-1024x328.webp" class="d-block w-100" alt="Banner Aplikasi 2">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2>Benefit yang kami tawarkan</h2>
+                <p>Kami menyediakan produk digital untuk kebutuhan Bisnis maupun personal dengan kualitas nomor satu</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-md-3 mb-4">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <img src="https://yuscom.co.id/wp-content/uploads/2023/07/cs-24-jam-150x150.png" alt="CS 24 Jam" class="img-fluid">
+                        </div>
+                        <h4>Layanan CS<br>24 Jam</h4>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <img src="https://yuscom.co.id/wp-content/uploads/2023/07/produk-digital-150x150.png" alt="Produk Kompetitif" class="img-fluid">
+                        </div>
+                        <h4>Produk<br>Kompetitif</h4>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <img src="https://yuscom.co.id/wp-content/uploads/2023/07/produk-berkualitas-150x150.png" alt="Produk Berkualitas" class="img-fluid">
+                        </div>
+                        <h4>Produk<br>Berkualitas</h4>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <img src="https://yuscom.co.id/wp-content/uploads/2023/07/negotiable-150x150.png" alt="Harga Negotiabel" class="img-fluid">
+                        </div>
+                        <h4>Harga<br>Negotiabel</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2>Kami menyediakan<br>Produk Digital Dengan Kualitas Nomor Satu</h2>
+            </div>
+            
+            <div class="row mb-4">
+                <div class="col-md-4 mb-4">
+                    <div class="product-card">
+                        <div class="product-icon">
+                            <img src="https://yuscom.co.id/wp-content/uploads/2023/07/Pulsa-Isi-Ulang-150x150.png" alt="Pulsa Isi Ulang" class="img-fluid">
+                        </div>
+                        <h4>Pulsa Isi Ulang</h4>
+                        <p>Pulsa All Provider dengan harga yang kompetitif</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="product-card">
+                        <div class="product-icon">
+                            <img src="https://yuscom.co.id/wp-content/uploads/2023/07/paket-internet-150x150.png" alt="Data Internet" class="img-fluid">
+                        </div>
+                        <h4>Data Internet</h4>
+                        <p>Paket Data Internet dengan harga kompetitif</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="product-card">
+                        <div class="product-icon">
+                            <img src="https://yuscom.co.id/wp-content/uploads/2023/07/nelpon-dan-sms-150x150.png" alt="Telpon dan SMS" class="img-fluid">
+                        </div>
+                        <h4>Telpon dan SMS</h4>
+                        <p>Paket Nelpon dan SMS dari semua provider</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mb-4">
+                <div class="col-md-4 mb-4">
+                    <div class="product-card">
+                        <div class="product-icon">
+                            <img src="https://yuscom.co.id/wp-content/uploads/2023/07/listrik-150x150.png" alt="Tagihan Listrik" class="img-fluid">
+                        </div>
+                        <h4>Tagihan Listrik</h4>
+                        <p>Pembelian Token listrik dan Pembayaran tagihan</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="product-card">
+                        <div class="product-icon">
+                            <img src="https://yuscom.co.id/wp-content/uploads/2023/07/uang-digital-150x150.png" alt="Uang Digital" class="img-fluid">
+                        </div>
+                        <h4>Uang Digital</h4>
+                        <p>Top Up saldo e-money seperti Dana, Gopay, Dll</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="product-card">
+                        <div class="product-icon">
+                            <img src="https://yuscom.co.id/wp-content/uploads/2023/07/voc-game-150x150.png" alt="Voucher Game" class="img-fluid">
+                        </div>
+                        <h4>Voucher Game</h4>
+                        <p>Top-up Freefire, Mobile Legend, dll</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <a href="https://t.me/yuscomchannel" class="btn btn-primary btn-lg">Harga Selengkapnya</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Buttons -->
+    <div class="floating-contact">
+        <a href="https://t.me/HELPDESK_YUSCOM" class="contact-btn telegram" title="Telegram">
+            <i class="fab fa-telegram-plane"></i>
+        </a>
+        <a href="https://wa.me/6281234567890" class="contact-btn whatsapp" title="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
